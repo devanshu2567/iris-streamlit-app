@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1kJxlBAJ1LzkK0cJFN96xGEyTqGAItxva
 """
 
-!pip install -q scikit-learn joblib
+
 
 from sklearn.datasets import load_iris
 from sklearn.model_selection import train_test_split
